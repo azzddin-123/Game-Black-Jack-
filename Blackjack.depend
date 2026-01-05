@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1735138088 source:c:\users\pc\documents\le projet poo c++\blackjack\blackjack\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+	<random>
+	<ctime>
+
